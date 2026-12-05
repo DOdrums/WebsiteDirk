@@ -25,7 +25,6 @@
     <!-- Hreflang for multi-language SEO -->
     <link rel="alternate" hreflang="en" href="https://dirkornee.nl/en/">
     <link rel="alternate" hreflang="nl" href="https://dirkornee.nl/nl/">
-    <link rel="alternate" hreflang="x-default" href="https://dirkornee.nl/">
 
     <link rel="canonical" href="https://dirkornee.nl/en/">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo/logo-white.png">
@@ -37,27 +36,28 @@
           rel="stylesheet">
 </head>
 <body class="home-page">
-<div class="lang-switcher" aria-label="Language Selector">
-    <a href="#" onclick="setLanguage('nl')">NL</a>
-    <span>|</span>
-    <a href="#" class="active" onclick="setLanguage('en')">EN</a>
-</div>
-<nav>
-    <a href="index.html" class="active"><i class="fas fa-home"></i></a>
-    <a href="work.html"><i class="fas fa-folder"></i></a>
-    <a href="contact.html"><i class="fas fa-envelope"></i></a>
-    <a href="instagram.html"><i class="fab fa-instagram"></i></a>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="music-profile-header-row">
+<nav class="lang-switcher" aria-label="Language">
+    <a href="../nl/" lang="nl" hreflang="nl" aria-label="Nederlands">NL</a>
+    <a href="../en/" hreflang="en" aria-label="English" aria-current="page">EN</a>
 </nav>
-<script>
-    function setLanguage(lang) {
-        document.cookie = "lang=" + lang + "; path=/; max-age=" + (60 * 60 * 24 * 365);
-        const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-        window.location.href = '../' + lang + '/' + currentPage;
-    }
-</script>
+<div class="profile-switch-row music-profile-switch-row">
+    <a class="profile-switch" href="../?choose&amp;lang=en">
+        <span class="profile-switch-icons" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../assets/profile-icons.svg#drum"></use></svg><svg viewBox="0 0 24 24"><use href="../assets/profile-icons.svg#code"></use></svg></span>
+        <span>Switch profile</span>
+    </a>
+</div>
+</div>
+<nav class="music-nav" aria-label="Music">
+    <a href="./" aria-current="page" aria-label="Home"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#home"></use></svg></a>
+    <a href="work.html" aria-label="Work"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#work"></use></svg></a>
+    <a href="contact.html" aria-label="Contact"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#contact"></use></svg></a>
+    <a href="instagram.html" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#instagram"></use></svg></a>
+</nav>
 <div class="container">
 
-    <main>
+    <main id="content" tabindex="-1">
         <div class="home-grid">
             <div class="home-text">
                 <h1>Dirk Ornee</h1>
@@ -65,12 +65,13 @@
                 <p>After studying jazz drums in Enschede, the Netherlands, I have been a gigging drummer for over 10
                     years. I have played with various bands and artists like Dual City Concert Band, Supermoon, Julie
                     Huard, Millenium Jazz Orchestra and more. Currently holding down the drum chair with <a
-                            href="https://www.newsoundjazzmachine.nl/" target="_blank">New Sound Jazz Machine</a> and <a
+                            href="https://www.newsoundjazzmachine.nl/" target="_blank">East Sound Jazz Machine</a> and <a
                             href="https://www.love-sound.nl/artiest/trip-the-light/" target="_blank">Trip the Light</a>.
                 </p>
             </div>
             <div class="home-image">
-                <img src="../assets/images/cousinhatfield-6481-klein.jpeg" alt="Dirk Ornee" class="profile-img">
+                <img src="../assets/images/cousinhatfield-6481-klein.jpeg" alt="Dirk Ornee" class="profile-img"
+                     width="1400" height="2100" fetchpriority="high">
             </div>
         </div>
     </main>

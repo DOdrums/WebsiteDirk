@@ -27,7 +27,6 @@
     <!-- Hreflang for multi-language SEO -->
     <link rel="alternate" hreflang="en" href="https://dirkornee.nl/en/work.html">
     <link rel="alternate" hreflang="nl" href="https://dirkornee.nl/nl/work.html">
-    <link rel="alternate" hreflang="x-default" href="https://dirkornee.nl/">
 
     <link rel="canonical" href="https://dirkornee.nl/nl/work.html">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo/logo-white.png">
@@ -39,74 +38,75 @@
           rel="stylesheet">
 </head>
 <body class="work-page">
-<div class="lang-switcher" aria-label="Language Selector">
-    <a href="#" class="active" onclick="setLanguage('nl')">NL</a>
-    <span>|</span>
-    <a href="#" onclick="setLanguage('en')">EN</a>
-</div>
-<nav>
-    <a href="index.html"><i class="fas fa-home"></i></a>
-    <a href="work.html" class="active"><i class="fas fa-folder"></i></a>
-    <a href="contact.html"><i class="fas fa-envelope"></i></a>
-    <a href="instagram.html"><i class="fab fa-instagram"></i></a>
+<a class="skip-link" href="#content">Naar de inhoud</a>
+<div class="music-profile-header-row">
+<nav class="lang-switcher" aria-label="Taal">
+    <a href="../nl/work.html" hreflang="nl" aria-label="Nederlands" aria-current="page">NL</a>
+    <a href="../en/work.html" lang="en" hreflang="en" aria-label="English">EN</a>
 </nav>
-<script>
-    function setLanguage(lang) {
-        document.cookie = "lang=" + lang + "; path=/; max-age=" + (60 * 60 * 24 * 365);
-        const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-        window.location.href = '../' + lang + '/' + currentPage;
-    }
-</script>
+<div class="profile-switch-row music-profile-switch-row">
+    <a class="profile-switch" href="../?choose&amp;lang=nl">
+        <span class="profile-switch-icons" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="../assets/profile-icons.svg#drum"></use></svg><svg viewBox="0 0 24 24"><use href="../assets/profile-icons.svg#code"></use></svg></span>
+        <span>Wissel van profiel</span>
+    </a>
+</div>
+</div>
+<nav class="music-nav" aria-label="Muziek">
+    <a href="./" aria-label="Home"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#home"></use></svg></a>
+    <a href="work.html" aria-current="page" aria-label="Werk"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#work"></use></svg></a>
+    <a href="contact.html" aria-label="Contact"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#contact"></use></svg></a>
+    <a href="instagram.html" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="../assets/music-icons.svg#instagram"></use></svg></a>
+</nav>
 <div class="container">
 
-    <main>
+    <main id="content" tabindex="-1">
         <h1>Werk</h1>
         <div class="work-intro">
-            <h4>Een overzicht van muziek waaraan ik heb gewerkt als drummer en sound engineer.</h4>
+            <p>Een overzicht van muziek waaraan ik heb gewerkt als drummer en sound engineer.</p>
         </div>
         <div class="work-grid">
             <div class="work-item">
-                <h3>New Sound Jazz Machine</h3>
+                <h2>East Sound Jazz Machine</h2>
                 <p>Drums door Dirk Ornee, <a href="https://www.newsoundjazzmachine.nl/" target="_blank">bezoek
                     website</a></p>
                 <div class="video-container">
                     <iframe width="560" height="315" src="https://www.youtube.com/embed/s8_gKmqOCv0?si=T8KyRTwvNgIlwBMS"
-                            title="YouTube video player" frameborder="0"
+                            title="East Sound Jazz Machine" loading="lazy"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
             </div>
 
             <div class="work-item">
-                <h3>Lix</h3>
+                <h2>Lix</h2>
                 <p>Gemasterd door Dirk Ornee</p>
                 <div class="video-container">
                     <iframe width="560" height="315" src="https://www.youtube.com/embed/NxPrIqjcn4w?si=D9LCfyof5SAmlp5m"
-                            title="YouTube video player" frameborder="0"
+                            title="Lix" loading="lazy"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
             </div>
 
             <div class="work-item">
-                <h3>Trip the light</h3>
+                <h2>Trip the light</h2>
                 <p>Soulvolle en funky bruiloftsband, <a href="https://www.love-sound.nl/artiest/trip-the-light/"
                                                         target="_blank">boek hier</a>
                 </p>
                 <div class="video-container">
                     <iframe width="560" height="315" src="https://www.youtube.com/embed/8drEG5UsmJc?si=Amso5I-eUWY1VIBW"
-                            title="YouTube video player" frameborder="0"
+                            title="Trip the Light" loading="lazy"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
             </div>
 
             <div class="work-item">
-                <h3>Groovy Rutte</h3>
+                <h2>Groovy Rutte</h2>
                 <p>Grappige drumvideo door Dirk Ornee</p>
                 <div class="video-container">
                     <iframe width="560" height="315" src="https://www.youtube.com/embed/LJz-FxgSFj0?si=nElb6J4ODUkmraWP"
-                            title="YouTube video player" frameborder="0"
+                            title="Groovy Rutte" loading="lazy"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
