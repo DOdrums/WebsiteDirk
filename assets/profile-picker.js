@@ -13,23 +13,24 @@
             languageNav: 'Language',
             intro: 'Select a profile.',
             musicTitle: 'Musician & Mixing Engineer',
-            musicDescription: 'Selected performance and studio work.',
-            musicAction: 'Music profile',
+            musicDescription: 'Have a look and listen to some of the projects I\'ve collaborated\n' +
+                '                on.',
+            musicAction: 'View music',
             softwareTitle: 'Software Engineer',
-            softwareDescription: 'Software engineering experience and projects.',
-            softwareAction: 'Software profile'
+            softwareDescription: 'A glimpse into my work as a software engineer.',
+            softwareAction: 'View software'
         },
         nl: {
             title: 'Dirk Ornée | Muziek & Software Engineering',
             description: 'Ontdek het werk van Dirk Ornée als muzikant, mix engineer en software engineer.',
             languageNav: 'Taal',
             intro: 'Kies een profiel.',
-            musicTitle: 'Muzikant & Mix Engineer',
-            musicDescription: 'Geselecteerde optredens en studiowerk.',
-            musicAction: 'Muziekprofiel',
+            musicTitle: 'Muzikant & Mixing Engineer',
+            musicDescription: 'Neem een kijkje en luister naar een aantal projecten waaraan ik heb meegewerkt.',
+            musicAction: 'Bekijk muziek',
             softwareTitle: 'Software Engineer',
-            softwareDescription: 'Ervaring en projecten in software engineering.',
-            softwareAction: 'Softwareprofiel'
+            softwareDescription: 'Een kijkje in mijn werk als software engineer.',
+            softwareAction: 'Bekijk software'
         }
     };
 
