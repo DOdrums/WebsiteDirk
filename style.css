@@ -17,7 +17,7 @@
 body {
     font-family: 'Source Sans Pro', sans-serif;
     font-size: 1.125rem;
-    background: linear-gradient(135deg, #e5b9a8 0%, #a595b5 100%);
+    background: linear-gradient(135deg, #efe2da 0%, #c7bccf 100%);
     background-attachment: fixed;
     color: var(--text-color);
     line-height: 1.6;
@@ -619,7 +619,7 @@ body.software-page footer {
 .picker-page .profile-panel {
     max-width: 58rem;
     padding-block-start: calc(clamp(2rem, 6vw, 4rem) + 0.75rem);
-    background: linear-gradient(to right, #fff2f0 0%, #fff9f8 65%, #fff 100%);
+    background: linear-gradient(to right, #fff2f0 0%, #fff9f8 42%, #fff 72%);
 }
 
 .picker-page .profile-intro {
@@ -647,24 +647,18 @@ body.software-page footer {
 .picker-page .profile-card {
     align-items: flex-start;
     min-height: 15rem;
-    border-color: #e2e5e9;
-    border-radius: 4px;
-    background: #fff;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
     color: #4b5563;
     text-align: left;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.picker-page .profile-card-music {
-    border-color: #ead9d8;
-    background: #fffaf9;
+    box-shadow: none;
+    transform: none;
+    transition: color 0.2s ease;
 }
 
 .picker-page .profile-card:hover {
-    border-color: #aab3bf;
-    background: #fafbfc;
-    box-shadow: none;
-    transform: none;
+    color: #334155;
 }
 
 .picker-page .profile-card h2 {
@@ -684,12 +678,62 @@ body.software-page footer {
     font-size: 0.95rem;
 }
 
-.picker-page .profile-card-action span {
-    transition: none;
+.picker-page .profile-card-action [data-picker-copy] {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition: text-decoration-thickness 120ms ease;
 }
 
-.picker-page .profile-card:hover .profile-card-action span {
+.picker-page .profile-card:is(:hover, :focus-visible, :active) .profile-card-action [data-picker-copy] {
+    text-decoration-thickness: 2px;
+}
+
+.picker-page .profile-card-arrow {
+    display: inline-block;
+}
+
+.picker-page .profile-card:hover .profile-card-action [data-picker-copy],
+.picker-page .profile-card:hover .profile-card-arrow {
     transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .picker-page .profile-card-arrow {
+        transition: transform 160ms ease-out;
+    }
+
+    .picker-page .profile-card:is(:hover, :focus-visible, :active) .profile-card-arrow {
+        transform: translateX(4px);
+    }
+
+    .picker-page .profile-card-music .profile-illustration {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 180ms ease-out;
+    }
+
+    .picker-page .profile-card-music:is(:hover, :focus-visible, :active) .profile-illustration {
+        transform: rotate(-6deg);
+    }
+
+    .picker-page .profile-card-software .profile-illustration {
+        overflow: visible;
+    }
+
+    .picker-page .profile-code-bracket-left,
+    .picker-page .profile-code-bracket-right {
+        transform-box: fill-box;
+        transition: transform 160ms ease-out;
+    }
+
+    .picker-page .profile-card-software:is(:hover, :focus-visible, :active) .profile-code-bracket-left {
+        transform: translateX(-2px);
+    }
+
+    .picker-page .profile-card-software:is(:hover, :focus-visible, :active) .profile-code-bracket-right {
+        transform: translateX(2px);
+    }
 }
 
 .picker-page .lang-switcher a {
@@ -758,15 +802,6 @@ body.software-page footer {
     border-block-start: 1px solid #e5e7eb;
     font-size: 0.95rem;
     line-height: 1.65;
-}
-
-.software-project .software-project-label {
-    margin-bottom: 0.25rem;
-    color: #64748b;
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
 }
 
 .profile-panel .software-project-heading {
