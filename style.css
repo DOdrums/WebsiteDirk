@@ -309,6 +309,7 @@ button:disabled {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     border-radius: 4px;
+    align-self: start;
 }
 
 .insta-item a {
